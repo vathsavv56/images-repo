@@ -1,0 +1,72 @@
+[
+  {
+    "question": "How do real-time multiplayer games synchronize players and game state?",
+    "thought": "How battle royale games update player positions, actions, damage, and nearby entities while keeping latency, predictive movement, and third-party encounters consistent.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How do game servers handle matchmaking and unpredictable player behavior?",
+    "thought": "How matchmaking algorithms balance skill, latency, availability, and player preferences while resiliently handling exploits or unexpected actions.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How do real-time synchronization engines maintain a consistent shared state?",
+    "thought": "How synchronization engines reconcile predictions, local state, server state, network delays, and conflicting updates across connected clients.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How does a linter detect source-code patterns?",
+    "thought": "How linters parse code, build syntax structures or abstract syntax trees, apply configured rules, and report matching patterns without executing the program.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How does AI context compaction preserve useful information?",
+    "thought": "How systems reduce long conversation context through summarization, retrieval, pruning, and structured memory while retaining relevant constraints and details.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How do spacecraft communicate with Earth across astronomical distances?",
+    "thought": "How satellites and deep-space probes transmit signals using directional antennas, frequency allocation, error correction, and radio ground-station networks despite extreme delay and signal loss.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How do diffing algorithms compare and reconcile content changes?",
+    "thought": "How algorithms such as Myers, patience, and patience-diff identify insertions, deletions, and substitutions in text while producing readable and efficient results.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How does the Brave Ads engine work and block advertisements?",
+    "thought": "How Brave separates ad delivery and privacy-preserving targeting from page content, evaluates ad rules, and blocks trackers and advertisements at the browser level.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How do programming languages implement regular expressions?",
+    "thought": "How regex engines compile patterns into automata or virtual-machine instructions and match dynamic patterns using backtracking, search algorithms, and engine-specific optimizations.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  },
+  {
+    "question": "How does an operating system schedule and execute cron jobs?",
+    "thought": "How operating systems persist job definitions, calculate next execution times, wait for due jobs, and invoke processes while handling missed, overlapping, or failed runs.",
+    "category": "technical",
+    "status": "exploring",
+    "date": "dec 2026"
+  }
+]
